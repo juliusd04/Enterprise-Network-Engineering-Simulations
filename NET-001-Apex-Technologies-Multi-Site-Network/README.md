@@ -62,6 +62,7 @@ The network must be properly configured, documented, and tested before receiving
 | Supporting Screenshots Collected | 69 |
 
 ## Network Topology
+![NET-001 Network Topology](Screenshots/01-Network-Topology/Screenshot%202026-12-30%20114140.png)
 
 The network consists of four office LANs interconnected through six routers. Four routers provide connectivity for their respective office locations, while two additional routers provide transit connectivity between office networks.
 
@@ -491,3 +492,35 @@ Cisco Certified Network Associate (CCNA) - In Progress
 Apex Technologies is a fictional organization created for educational and professional development purposes.
 
 This project was independently implemented in Cisco Packet Tracer and does not represent a production enterprise network or professional employment.
+## Supporting Technical Documentation
+
+| Document | Description |
+|---|---|
+| [Business Requirements](requirements/Business-Requirements.md) | Business objectives, technical requirements, and acceptance criteria |
+| [IPv4 Addressing Plan](configurations/IP-Addressing-Plan.md) | Network inventory, interface assignments, and workstation addressing |
+| [Static Routing Plan](configurations/Static-Routing-Plan.md) | Static route configurations, next-hop assignments, and routing paths |
+| [Network Verification Report](verification/Network-Verification.md) | Testing results, troubleshooting, and final technical acceptance |
+
+## Implementation and Verification Evidence
+
+A total of 69 supporting screenshots were collected throughout the implementation and evaluation process.
+
+| Screenshot Category | Description |
+|---|---|
+| [Network Topology](Screenshots/01-Network-Topology/) | Physical network design and office infrastructure |
+| [Interface Configuration](Screenshots/02-Interface-Configuration/) | Router and switch interface configurations |
+| [IPv4 Addressing](Screenshots/03-IPv4-Addressing/) | Workstation addressing and subnet mask verification |
+| [Static Routing](Screenshots/04-Static-Routing/) | Static route configurations and routing tables |
+| [Connectivity Testing](Screenshots/05-Connectivity-Testing/) | Local and inter-office ping tests and traceroute results |
+| [Switching and ARP](Screenshots/06-Switching-and-ARP/) | MAC address tables and ARP cache analysis |
+| [Security and Final Audit](Screenshots/07-Security-and-Final-Audit/) | Device security configurations and final infrastructure review |
+
+Password information has been redacted from the published screenshots.
+
+## Cisco Packet Tracer Project File
+
+The completed network implementation is available for download and independent inspection.
+
+[Download the completed NET-001 Packet Tracer project](NET-001%20-%20Apex%20Technologies%20Multi-Site%20Network%20COMPLETED%20COMPLETED.pkt?raw=true)
+
+Cisco Packet Tracer is required to open and interact with the project file.
